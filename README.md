@@ -186,6 +186,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [a_vi_vim_graphical_cheat_sheet_tutorial](http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html)
     - [Vim Quick Reference Card](https://michaelgoerz.net/refcards/vimqrc.pdf)
     - [A really easy to read and comprehensive guide on vim.](https://vim.rtorr.com/)
+    - [Searchable Vim cheat sheet, every command grouped by task and linked to a hands-on lesson](https://www.vimninja.com/reference)
 - [GNU Emacs](https://www.gnu.org/software/emacs/refcards/pdf/refcard.pdf)
     - [Paredit Cheatsheet](https://www.emacswiki.org/emacs/PareditCheatsheet)
 - IntellJ IDEA
