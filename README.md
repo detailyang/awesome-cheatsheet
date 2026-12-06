@@ -38,6 +38,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
     - [UI-Testing-Cheat-Sheet](https://github.com/joemasilotti/UI-Testing-Cheat-Sheet)
 - [saltstack](https://github.com/saltstack/salt/wiki/Cheat-Sheet)
 - [nginx-cheatsheet](https://github.com/SimulatedGREG/nginx-cheatsheet)
+- [github-repo-health-metrics-mcp](https://www.mcpstamp.com/free-servers/github-repo-health-metrics-mcp/) - Free MCP server for checking live GitHub repository health, release cadence, and activity metrics
 
 
 ## Programming Languages
