@@ -258,6 +258,8 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [math-as-code](https://github.com/Jam3/math-as-code)
 - [MobileApp-Pentest-Cheatsheet](https://github.com/tanprathan/MobileApp-Pentest-Cheatsheet)
 - [Network-related cheatsheets](https://web.archive.org/web/20240612064952/https://packetlife.net/library/cheat-sheets/)
+- [IPv4 subnet cheat sheet](https://localsectools.com/blog/ipv4-subnet-cheat-sheet-cidr-mask-wildcard-pdf/)
+- [Wireshark display filters cheat sheet](https://localsectools.com/blog/wireshark-display-filters-cheat-sheet-pdf/)
 - [api-cheat-sheet](https://github.com/RestCheatSheet/api-cheat-sheet)
 - [cheatsheets-ai](https://github.com/kailashahirwar/cheatsheets-ai)
 - [Systems Programming Cheat Sheet](https://github.com/jstrieb/systems-programming-cheat-sheet)
