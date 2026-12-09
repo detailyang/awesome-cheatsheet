@@ -94,6 +94,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
     - [A collection of Ruby Net::HTTP examples](https://github.com/augustl/net-http-cheat-sheet)
 - [rust-cheat-sheet](https://static.rust-lang.org/doc/0.9/complement-cheatsheet.html)
     - [Rust Language Cheat Sheet](https://cheats.rs/)
+    - [Rust Cheat Sheet with tested examples](https://github.com/Ralpberry-Labs/rust-cheatsheet)
 - [scala-cheat-sheet](http://docs.scala-lang.org/cheatsheets/)
 - [scheme-cheat-sheet](http://courses.cs.washington.edu/courses/cse341/02wi/scheme/cheat-sheet.html)
 - [shell-cheat-sheet](https://github.com/NisreenFarhoud/Bash-Cheatsheet)
@@ -112,6 +113,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [tcl-cheat-sheet](http://wiki.tcl.tk/10710)
 - [typescript-cheat-sheet](http://www.typescriptlang.org/Handbook/)
     - [TypeScript Cheat Sheet - CheatGrid](https://www.cheatgrid.com/programming-languages/0076-typescript-cheat-sheet)
+    - [TypeScript Cheat Sheet with type-checked examples](https://github.com/Ralpberry-Labs/typescript-cheatsheet)
 
 ## Software Testing
 
