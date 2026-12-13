@@ -258,6 +258,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [math-as-code](https://github.com/Jam3/math-as-code)
 - [MobileApp-Pentest-Cheatsheet](https://github.com/tanprathan/MobileApp-Pentest-Cheatsheet)
 - [Network-related cheatsheets](https://web.archive.org/web/20240612064952/https://packetlife.net/library/cheat-sheets/)
+- [GeekExperts IT cheat sheets](https://geekexperts.com/cheat-sheets/) - Ports, subnets, public DNS, HTTP status codes, Cisco/Extreme/Aruba CLI; printable, facts checked against RFCs, IANA and vendor docs
 - [api-cheat-sheet](https://github.com/RestCheatSheet/api-cheat-sheet)
 - [cheatsheets-ai](https://github.com/kailashahirwar/cheatsheets-ai)
 - [Systems Programming Cheat Sheet](https://github.com/jstrieb/systems-programming-cheat-sheet)
