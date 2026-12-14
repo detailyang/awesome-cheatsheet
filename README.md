@@ -208,6 +208,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [awk-nawk-and-gawk-cheat-sheet](http://www.catonmat.net/blog/awk-nawk-and-gawk-cheat-sheet/)
 - [curl](https://github.com/bagder/curl-cheat-sheet)
 - [dtrace and stap](http://myaut.github.io/dtrace-stap-book/dtrace-stap-cheatsheet.pdf)
+- [find and xargs cheat sheet](https://autocatsol.com/cheatsheets/find-xargs-cheatsheet.html)
 - [GDAL/OGR command-line tools](https://github.com/dwtkns/gdal-cheat-sheet)
 - [Git Cheat Sheet and Git Flow](https://github.com/arslanbilal/git-cheat-sheet)
     - [git_cheat_sheet](http://rogerdudler.github.io/git-guide/files/git_cheat_sheet.pdf)
