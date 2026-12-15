@@ -143,6 +143,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [jest-cheat-sheet](https://github.com/sapegin/jest-cheat-sheet)
 - [flexbox-cheatsheet](http://vudav.github.io/flexbox-cheatsheet/)
 - [vue-cheatsheet](https://devhints.io/vue)
+- [Chrome Secret Menus](https://github.com/sparkyrider/chrome-secret-menus)
 
 ## Back-End Development
 
