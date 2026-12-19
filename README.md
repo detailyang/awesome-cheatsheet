@@ -89,6 +89,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
     - [R Cheat Sheets](https://www.rstudio.com/resources/cheatsheets/)
 - [racket-cheat-sheet](http://docs.racket-lang.org/guide/)
 - [ragel-cheat-sheet](https://github.com/calio/ragel-cheat-sheet)
+- [rattle-cheatsheet](https://github.com/Ezra-Zhao/rattle-cheatsheet)
 - [rebol-cheat-sheet](https://web.archive.org/web/20210918070336/https://rebol.desajn.net/cheatsheet.html)
 - [ruby-cheat-sheet](https://github.com/brennovich/cheat-ruby-sheets)
     - [A collection of Ruby Net::HTTP examples](https://github.com/augustl/net-http-cheat-sheet)
