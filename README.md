@@ -62,6 +62,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [golang-cheat-sheet](https://github.com/a8m/go-lang-cheat-sheet)
     - [Cheat sheet for some of the common concurrent flows in Go](https://github.com/rakyll/coop)
     - [Go crash course cheatsheet - Devhints](https://devhints.io/go)
+- [haskell-cabal-cheat-sheet](https://coldwa.st/e/c/cabal)
 - [java-cheat-sheet](http://introcs.cs.princeton.edu/java/11cheatsheet/)
     - [java8-cheat-sheet](https://github.com/BafS/Java8-CheatSheet)
 - [javascript-cheat-sheet](http://www.cheatography.com/davechild/cheat-sheets/javascript/)
