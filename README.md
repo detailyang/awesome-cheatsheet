@@ -60,6 +60,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [f#-cheat-sheet](https://web.archive.org/web/20210920081335/http://dungpa.github.io/fsharp-cheatsheet/)
 - [flow-cheat-sheet](https://devhints.io/flow)
 - [golang-cheat-sheet](https://github.com/a8m/go-lang-cheat-sheet)
+- [haskell-cabal-cheat-sheet](https://coldwa.st/e/c/cabal)
     - [Cheat sheet for some of the common concurrent flows in Go](https://github.com/rakyll/coop)
     - [Go crash course cheatsheet - Devhints](https://devhints.io/go)
 - [java-cheat-sheet](http://introcs.cs.princeton.edu/java/11cheatsheet/)
