@@ -170,6 +170,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [postgresql](https://dzone.com/refcardz/essential-postgresql) (open in a new tab if it doesn't work for you)
 - [sql-join-cheat-sheet](http://coolshell.cn/articles/3463.html)
 - [SQL](http://www.sql-tutorial.net/sql-cheat-sheet.pdf)
+    - [SQL Window Functions Cheat Sheet - DeskCheatSheet](https://deskcheatsheet.pages.dev/articles/sql-window-functions-row-number-rank-lag-lead/)
 
 ## Theory
 
