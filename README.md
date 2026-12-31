@@ -94,6 +94,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
     - [A collection of Ruby Net::HTTP examples](https://github.com/augustl/net-http-cheat-sheet)
 - [rust-cheat-sheet](https://static.rust-lang.org/doc/0.9/complement-cheatsheet.html)
     - [Rust Language Cheat Sheet](https://cheats.rs/)
+    - [Rust Cheat Sheet with tested examples](https://github.com/Ralpberry-Labs/rust-cheatsheet)
 - [scala-cheat-sheet](http://docs.scala-lang.org/cheatsheets/)
 - [scheme-cheat-sheet](http://courses.cs.washington.edu/courses/cse341/02wi/scheme/cheat-sheet.html)
 - [shell-cheat-sheet](https://github.com/NisreenFarhoud/Bash-Cheatsheet)
@@ -104,6 +105,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
     - [awesome-shell](https://github.com/alebcay/awesome-shell)
     - [oh-my-zsh cheatsheet](https://github.com/robbyrussell/oh-my-zsh/wiki/Cheatsheet)
     - [Shell scripting cheatsheet - Devhints](https://devhints.io/bash)
+    - [Linux Commands Cheat Sheet - WebTerm](https://learn.webterm.app/en/cheatsheet/linux)
 - [solidity](https://github.com/manojpramesh/solidity-cheatsheet/)
 - [smalltalk-cheat-sheet](http://stephane.ducasse.free.fr/Teaching/0809Turino/st-cheatsheet.pdf)
 - [swift cheatsheet](https://github.com/iwasrobbed/Swift-CheatSheet)
@@ -112,6 +114,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [tcl-cheat-sheet](http://wiki.tcl.tk/10710)
 - [typescript-cheat-sheet](http://www.typescriptlang.org/Handbook/)
     - [TypeScript Cheat Sheet - CheatGrid](https://www.cheatgrid.com/programming-languages/0076-typescript-cheat-sheet)
+    - [TypeScript Cheat Sheet with type-checked examples](https://github.com/Ralpberry-Labs/typescript-cheatsheet)
 
 ## Software Testing
 
@@ -131,7 +134,6 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [jquery](https://oscarotero.com/jquery/)
     - [jquery-cheatsheet]([http://lab.abhinayrathore.com/jquery-cheatsheet/](https://web.archive.org/web/20181029034237/http://lab.abhinayrathore.com/jquery-cheatsheet/))
 - [react-cheatsheet](https://reactcheatsheet.com/)
-- [react-native-cheat-sheet](https://github.com/refinery29/react-native-cheat-sheet)
 - [react-native-styling-cheat-sheet](https://github.com/vhpoet/react-native-styling-cheat-sheet)
 - [redux](https://devhints.io/redux)
 - [underscore-cheat-sheet](https://appletree.or.kr/quick_reference_cards/JavaScript/Underscore.js%20API%20Cheat%20sheet.pdf)
@@ -143,6 +145,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [jest-cheat-sheet](https://github.com/sapegin/jest-cheat-sheet)
 - [flexbox-cheatsheet](http://vudav.github.io/flexbox-cheatsheet/)
 - [vue-cheatsheet](https://devhints.io/vue)
+- [Chrome Secret Menus](https://github.com/sparkyrider/chrome-secret-menus)
 
 ## Back-End Development
 
@@ -170,6 +173,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [postgresql](https://dzone.com/refcardz/essential-postgresql) (open in a new tab if it doesn't work for you)
 - [sql-join-cheat-sheet](http://coolshell.cn/articles/3463.html)
 - [SQL](http://www.sql-tutorial.net/sql-cheat-sheet.pdf)
+    - [SQL Window Functions Cheat Sheet - DeskCheatSheet](https://deskcheatsheet.pages.dev/articles/sql-window-functions-row-number-rank-lag-lead/)
 
 ## Theory
 
@@ -186,6 +190,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [a_vi_vim_graphical_cheat_sheet_tutorial](http://www.viemu.com/a_vi_vim_graphical_cheat_sheet_tutorial.html)
     - [Vim Quick Reference Card](https://michaelgoerz.net/refcards/vimqrc.pdf)
     - [A really easy to read and comprehensive guide on vim.](https://vim.rtorr.com/)
+    - [Vim Cheat Sheet - WebTerm](https://learn.webterm.app/en/cheatsheet/vim)
 - [GNU Emacs](https://www.gnu.org/software/emacs/refcards/pdf/refcard.pdf)
     - [Paredit Cheatsheet](https://www.emacswiki.org/emacs/PareditCheatsheet)
 - IntellJ IDEA
@@ -216,11 +221,14 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
     - [git-flow-cheatsheet](https://github.com/danielkummer/git-flow-cheatsheet)
     - [interactive git cheat sheet](https://web.archive.org/web/20230609010002/http://the-awesome-git-cheat-sheet.com/)
     - [Git Worktree Cheat Sheet](https://github.com/KuzscoTech/kush-exe/blob/main/cheatsheets/git-worktree-explained.md)
+    - [Git Cheat Sheet - WebTerm](https://learn.webterm.app/en/cheatsheet/git)
+- [Herdr Cheat Sheet - WebTerm](https://learn.webterm.app/en/cheatsheet/herdr)
 - [Kafka](https://github.com/Landoop/kafka-cheat-sheet)
 - [latexsheet](http://wch.github.io/latexsheet/)
 - [mac-command-line-cheatsheet](https://github.com/herrbischoff/awesome-osx-command-line)
 - [matlab-cheatsheet](http://web.mit.edu/18.06/www/Spring09/matlab-cheatsheet.pdf)
 - [Mobaxterm](https://mobaxterm.mobatek.net/documentation.html)
+- [Nmap](https://dailydebian.com/blogs/cheat-sheets/nmap-cheat-sheet)
 - [Octave-cheatsheet](http://ais.informatik.uni-freiburg.de/teaching/ss14/robotics/etc/cheatsheet.pdf)
 - [rspec](https://gist.github.com/dnagir/663876)
 - [RSpec cheatsheet](https://github.com/eliotsykes/rspec-rails-examples)
@@ -228,6 +236,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [sed-stream-editor-cheat-sheet](http://www.catonmat.net/blog/sed-stream-editor-cheat-sheet/)
 - [terminal-mac-cheatsheet](https://github.com/0nn0/terminal-mac-cheatsheet)
 - [tmux](https://gist.github.com/andreyvit/2921703)
+    - [tmux Cheat Sheet - WebTerm](https://learn.webterm.app/en/cheatsheet/tmux)
 - [Unix Toolbox](https://web.archive.org/web/20210916210855/http://cb.vu/unixtoolbox.xhtml)
 - [sysadmin](https://github.com/kahun/awesome-sysadmin)
 - [systemtap-cheat-sheet](https://github.com/calio/systemtap-cheat-sheet)
@@ -259,6 +268,8 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [math-as-code](https://github.com/Jam3/math-as-code)
 - [MobileApp-Pentest-Cheatsheet](https://github.com/tanprathan/MobileApp-Pentest-Cheatsheet)
 - [Network-related cheatsheets](https://web.archive.org/web/20240612064952/https://packetlife.net/library/cheat-sheets/)
+- [IPv4 subnet cheat sheet](https://localsectools.com/blog/ipv4-subnet-cheat-sheet-cidr-mask-wildcard-pdf/)
+- [Wireshark display filters cheat sheet](https://localsectools.com/blog/wireshark-display-filters-cheat-sheet-pdf/)
 - [api-cheat-sheet](https://github.com/RestCheatSheet/api-cheat-sheet)
 - [cheatsheets-ai](https://github.com/kailashahirwar/cheatsheets-ai)
 - [Systems Programming Cheat Sheet](https://github.com/jstrieb/systems-programming-cheat-sheet)
