@@ -134,7 +134,6 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [jquery](https://oscarotero.com/jquery/)
     - [jquery-cheatsheet]([http://lab.abhinayrathore.com/jquery-cheatsheet/](https://web.archive.org/web/20181029034237/http://lab.abhinayrathore.com/jquery-cheatsheet/))
 - [react-cheatsheet](https://reactcheatsheet.com/)
-- [react-native-cheat-sheet](https://github.com/refinery29/react-native-cheat-sheet)
 - [react-native-styling-cheat-sheet](https://github.com/vhpoet/react-native-styling-cheat-sheet)
 - [redux](https://devhints.io/redux)
 - [underscore-cheat-sheet](https://appletree.or.kr/quick_reference_cards/JavaScript/Underscore.js%20API%20Cheat%20sheet.pdf)
