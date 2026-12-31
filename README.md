@@ -157,6 +157,7 @@ Inspired by [@sindresorhus](https://github.com/sindresorhus) [awesome](https://g
 - [syscall-cheatsheet](https://web.archive.org/web/20200620014648/http://syscalls.kernelgrok.com/)
 - [express-cheatsheet](https://quickref.me/express.html)
 - [Python FastApi](https://devsheets.io/sheets/fastapi)
+- [HTTP Status Codes Cheat Sheet - CodeShack](https://codeshack.io/http-status-codes/)
 
 ## Big Data
 - [machine-learning-cheat-sheet](https://github.com/soulmachine/machine-learning-cheat-sheet)
